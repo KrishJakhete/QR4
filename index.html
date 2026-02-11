@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Programming Languages Explorer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    background: #00c6ff;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00e1ff;
+}
+
+.lang-buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+.back {
+    background: orange;
+    margin-bottom: 20px;
+}
+
+.lang {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.logo {
+    width: 120px;
+    display: block;
+    margin: 20px auto;
+}
+</style>
+</head>
+
+<body>
+
+<header>Programming Languages Explorer</header>
+
+<!-- HOME -->
+<div class="container" id="home">
+
+<h2>What is a Programming Language?</h2>
+<p>
+A programming language is a formal system of communication that allows humans to instruct computers to perform specific tasks. Computers operate using binary code, which is difficult for humans to read and write directly. Programming languages act as a bridge between human logic and machine instructions. They allow developers to write structured and logical commands that are later translated into machine code. Every application, software, website, or digital system is built using programming languages. These languages provide rules, syntax, and structure for writing programs. They help in organizing complex instructions into readable and maintainable code. Over time, programming languages have evolved from low-level assembly languages to high-level, human-friendly languages.
+</p>
+
+<h2>Uses of Programming Languages</h2>
+<p>
+Programming languages are used in almost every field of technology. They are used to create websites, mobile applications, operating systems, games, artificial intelligence systems, and data analysis tools. In industries, programming languages are used for automation, robotics, financial systems, and cybersecurity. They are also used in scientific research, space exploration, medical systems, and embedded devices. Modern technologies like cloud computing, machine learning, and blockchain are all built using programming languages. Without programming languages, computers would not be able to perform useful tasks. They form the backbone of the digital world and are essential for innovation and technological advancement.
+</p>
+
+<h2>Types of Programming Languages</h2>
+
+<h3>Procedural Languages</h3>
+<p>
+Procedural programming languages follow a step-by-step approach to solving problems. Programs are divided into procedures or functions that perform specific tasks. These languages focus on sequences of instructions and logical flow. They are commonly used in system programming, embedded systems, and performance-critical applications. C is one of the most popular procedural languages.
+</p>
+
+<h3>Object-Oriented Languages</h3>
+<p>
+Object-oriented programming languages organize code using objects and classes. Each object contains data and methods that operate on that data. This approach improves code reuse, scalability, and maintainability. Languages like Java, Python, and C++ follow object-oriented principles.
+</p>
+
+<h3>Scripting Languages</h3>
+<p>
+Scripting languages are used to automate tasks and control software applications. They are often interpreted rather than compiled. These languages are widely used in web development, automation, and system administration. JavaScript and Python are common scripting languages.
+</p>
+
+<div class="lang-buttons">
+    <h2>Select a Language</h2>
+    <button onclick="showLang('c')">C</button>
+    <button onclick="showLang('java')">Java</button>
+    <button onclick="showLang('python')">Python</button>
+    <button onclick="showLang('js')">JavaScript</button>
+</div>
+
+</div>
+
+<script>
+function showLang(id) {
+    document.getElementById("home").classList.add("hidden");
+    document.getElementById(id).classList.remove("hidden");
+}
+function goHome() {
+    document.querySelectorAll(".lang").forEach(el => el.classList.add("hidden"));
+    document.getElementById("home").classList.remove("hidden");
+}
+</script>
+
+<!-- C -->
+<div class="lang hidden" id="c">
+<button class="back" onclick="goHome()">Back</button>
+<h2>C Programming Language</h2>
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png">
+
+<h3>Origin and History</h3>
+<p>
+C was developed by Dennis Ritchie at Bell Laboratories in 1972. It was created to build the UNIX operating system. Before C, most system software was written in assembly language, which was complex and difficult to maintain. C provided a higher-level structure while still allowing low-level memory access. It quickly became popular because of its speed, portability, and efficiency. Many modern languages such as C++, Java, and Python were influenced by C. It is often called the mother of all programming languages because of its strong impact on software development.
+</p>
+
+<h3>How C Works</h3>
+<p>
+C is a compiled language. The code written by the programmer is converted into machine code using a compiler. The compiled program is then executed directly by the computer. C provides direct memory access through pointers, which allows efficient system-level programming. It does not have built-in garbage collection, so memory management is done manually by the programmer. This gives more control over system resources and improves performance.
+</p>
+
+<h3>Features</h3>
+<p>
+C is known for its simplicity, speed, and efficiency. It supports structured programming, functions, pointers, and low-level memory operations. It provides direct interaction with hardware, making it suitable for operating systems and embedded systems. C is portable and can run on different platforms with minimal changes.
+</p>
+
+<h3>Modern Uses</h3>
+<p>
+C is widely used in operating systems, embedded systems, compilers, and performance-critical applications. Many modern software systems still rely on C for speed and efficiency. It is also used in microcontrollers, device drivers, and real-time systems.
+</p>
+</div>
+
+<!-- Java -->
+<div class="lang hidden" id="java">
+<button class="back" onclick="goHome()">Back</button>
+<h2>Java Programming Language</h2>
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg">
+
+<h3>Origin and History</h3>
+<p>
+Java was developed by James Gosling and his team at Sun Microsystems in 1995. It was designed with the principle of “write once, run anywhere.” The goal was to create a language that could run on different devices without modification. Java became popular because of its portability, security, and object-oriented design.
+</p>
+
+<h3>How Java Works</h3>
+<p>
+Java programs are compiled into bytecode instead of machine code. This bytecode runs on the Java Virtual Machine, which makes Java platform independent. The JVM acts as an interpreter between the program and the operating system.
+</p>
+
+<h3>Features</h3>
+<p>
+Java is object-oriented, secure, and portable. It provides automatic memory management through garbage collection. It also supports multithreading and strong type checking.
+</p>
+
+<h3>Modern Uses</h3>
+<p>
+Java is widely used in enterprise software, Android development, banking systems, and large-scale applications. Many corporate systems rely on Java for stability and performance.
+</p>
+</div>
+
+<!-- Python -->
+<div class="lang hidden" id="python">
+<button class="back" onclick="goHome()">Back</button>
+<h2>Python Programming Language</h2>
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg">
+
+<h3>Origin and History</h3>
+<p>
+Python was created by Guido van Rossum in 1991. It was designed to be simple, readable, and easy to learn. Over time, it became one of the most popular languages in the world.
+</p>
+
+<h3>How Python Works</h3>
+<p>
+Python is an interpreted language. The code is executed line by line by the Python interpreter. It uses dynamic typing and automatic memory management.
+</p>
+
+<h3>Features</h3>
+<p>
+Python has simple syntax, large libraries, cross-platform support, and strong community support. It is easy for beginners and powerful for professionals.
+</p>
+
+<h3>Modern Uses</h3>
+<p>
+Python is widely used in artificial intelligence, data science, web development, automation, and cybersecurity.
+</p>
+</div>
+
+<!-- JavaScript -->
+<div class="lang hidden" id="js">
+<button class="back" onclick="goHome()">Back</button>
+<h2>JavaScript Programming Language</h2>
+<img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png">
+
+<h3>Origin and History</h3>
+<p>
+JavaScript was developed by Brendan Eich in 1995. It was created to make web pages interactive. Over time, it evolved into one of the most important programming languages.
+</p>
+
+<h3>How JavaScript Works</h3>
+<p>
+JavaScript runs inside web browsers using engines like V8. It is interpreted and supports event-driven programming.
+</p>
+
+<h3>Features</h3>
+<p>
+JavaScript is dynamic, flexible, and supports asynchronous programming. It can run on both client and server sides.
+</p>
+
+<h3>Modern Uses</h3>
+<p>
+JavaScript is used in web development, mobile apps, games, and server-side applications using Node.js.
+</p>
+</div>
+
+</body>
+</html>
